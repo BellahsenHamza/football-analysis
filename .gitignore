@@ -1,0 +1,11 @@
+.env
+fb_env/
+__pycache__/
+*.py[cod]
+input_videos/
+output_videos/
+runs/
+stubs/
+training/football-players-detection-1/
+*.pyc
+*.pt
